@@ -16,6 +16,8 @@ rgb_colors = {}
 IGNORED_COLORS = []
 IGNORED_COLORS.append("73d216") # success color (always green)
 IGNORED_COLORS.append("6db442") # suggested color (always green)
+IGNORED_COLORS.append("b8bb26") # success color (always green)
+IGNORED_COLORS.append("98971a") # suggested color (always green)
 
 def hex_to_rgb(color):
     return tuple(int(color[i:i+2], 16) for i in (0, 2 ,4))
