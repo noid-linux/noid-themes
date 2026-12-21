@@ -1,16 +1,30 @@
-Adding a Mint-Y theme
-=====================
+<div align="center">
+	<img
+		src="https://github.com/noid-linux/.github/blob/main/assets/noid-logo.png?raw=true"
+		width="128"
+		alt="Noid Linux logo"
+	/>
+	<br />
+	<h1 align="center">Noid Linux GTK Theme</h1>
+	<p align="center">
+		<a href="https://noid-linux.github.io"><b>Website</b></a>
+		-
+		<a
+			href="https://github.com/linuxmint/mint-themes"
+			><b>Mint themes</b></a
+		>
+		-
+		<a href="https://matrix.to/#/#noid-support:ch-naseem.com"
+			><b>Community</b></a
+		>
+		- <a href="https://noid-linux.github.io/donate/"><b>Donate</b></a>
+	</p>
+</div>
 
-1. Add new colors to `constants.py`
-2. Add new hue to `colorize.py`
-3. Add the new color name to the lists in `update-variations.py`
-4. Run the Python script `update-variations.py` for the new color (e.g. `./update-variations.py Red`). 
-This will generate new assets in `src/Mint-Y/variations/`.
-5. Manually create a new directory for the new theme in `files/usr/share/themes`. It's best to copy an existing one as a template.
-    
-    In there:
-    - Adapt the theme name in `index.theme`.
-    - Create new `thumbnail.png` images.
-6. Run the Python script `generate-themes.py`. This will create the themes in the local directory `usr/share/themes`.
-7. Test the themes by copying them to `~/.themes` and applying them.
-8. In Git commit and push all newly created files to a new branch.
+## License
+
+This project is licensed under the same terms as
+[linuxmint/mint-themes][mint-themes]. See the `debian/copyright` file
+for details.
+
+[mint-themes]: https://github.com/linuxmint/mint-themes
